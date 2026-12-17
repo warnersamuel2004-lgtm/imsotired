@@ -48,8 +48,17 @@ body {
 }
 
 .back-to-top a {
-    color: #8a3b12;
+    display: inline-block;
+    background-color: #8a3b12;
+    color: #ffffff;
     font-weight: bold;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 999px;
+}
+
+.back-to-top a:hover {
+    background-color: #6b2c0c;
 }
 
 .video-box iframe {
